@@ -7,3 +7,5 @@ venv/
 # Generated data (any project)
 books.csv
 books.json
+quotes.csv
+quotes.json
