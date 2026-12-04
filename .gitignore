@@ -4,5 +4,6 @@ __pycache__/
 .venv/
 venv/
 
-# Generated data
+# Generated data (any project)
 books.csv
+books.json
